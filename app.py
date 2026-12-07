@@ -36,7 +36,7 @@ if user_preferences:
         with message.container():
             st.write("ระบบกำลังประมวลผลคำแนะนำดอกไม้ให้คุณ 🎴")
             st.caption("การประมวลผลใช้เวลาประมาณ 10 วินาที - 1 นาที ขึ้นอยู่กับความซับซ้อนของรายละเอียด")
-       try:
+        try:
             recommendations = get_recommendations(user_preferences)
         except Exception as e:
             st.warning("⚠️ ขณะนี้ระบบแนะนำขัดข้องชั่วคราว กรุณาลองใหม่อีกครั้งหรือกดรีเฟรชหน้าเว็บ")
