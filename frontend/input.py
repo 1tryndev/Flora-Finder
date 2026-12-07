@@ -69,9 +69,12 @@ def input_form():
         with col1:
             budget_min = st.number_input("งบประมาณขั้นต่ำ (บาท)", min_value=0, value=0, step=50)
         with col2:
-            budget_max = st.number_input("งบประมาณสูงสุด (บาท)", min_value=0, value=1000, step=50)
+            budget_max = st.number_input("งบประมาณสูงสุด (บาท)", min_value=20, value=1000, step=50)
+        if budget_max < 20:
+            st.warning("โปรดกรอกราคาสูงสุดขั้นต่ำ 20 บาท")
         if budget_max < budget_min:
             st.error("งบประมาณสูงสุดต้องมากกว่างบประมาณขั้นต่ำ")
+        
 
     # อยากได้อะไรเพิ่มเติม
     st.subheader("8. ความต้องการเพิ่มเติม")
