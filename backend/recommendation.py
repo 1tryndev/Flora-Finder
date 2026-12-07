@@ -77,7 +77,8 @@ def get_recommendations(user_preferences):
     - Consider all user's preferences and additional details when making recommendations.
     - If a field contains "อื่น ๆ" (Other), use the corresponding additional text field to understand the user's actual preference.
     - If a field is None or empty or no preference is specified, do not interpret it as a strict requirement.
-    - If unlimited_budget is True, do not apply a budget limit. But if it is False, consider the budget range when making recommendations.
+    - If unlimited_budget is True, do not apply a budget limit. But if it is False, consider the budget range when making recommendations and strictly respect the user's specified budget range (including low maximum budget such as 5 THB).
+      If realistic flowers at that exact price are limited in Thailand, state that clearly in the reason or approximate_price_range while staying faithful to the user's input.
     - If the user selects "ดอกไม้ชนิดเดียว", recommend a single flower type. If the user selects "ช่อดอกไม้หลายชนิด", recommend a flower bouquet combining multiple flower types. But if the user selects "ไม่จำกัด", you can recommend either a single flower type or a bouquet.
     - Provide realistic price ranges for the flowers in Thai Baht (THB) based on the current market in Thailand.
     - Respond primarily in Thai only. Use English only for relevant terms or English translations. Never include any other language under any circumstances.
