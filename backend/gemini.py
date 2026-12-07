@@ -18,6 +18,6 @@ def generate_response(prompt):
                                               contents=prompt, config=config)
         return response.text
     except errors.APIError as e:
-        raise RuntimeError("เซิร์ฟเวอร์ AI ขัดข้องชั่วคราว กรุณากดลองใหม่อีกครั้งหรือรีเฟรชหน้าเว็บ") from e
+        raise RuntimeError("เซิร์ฟเวอร์ AI ขัดข้องชั่วคราว กรุณาลองใหม่อีกครั้งหรือรีเฟรชหน้าเว็บ") from e
     except Exception as e:
-        raise RuntimeError("เกิดข้อผิดพลาดระหว่างประมวลผล กรุณากดลองใหม่อีกครั้งหรือรีเฟรชหน้าเว็บ") from e
+        raise RuntimeError("เกิดข้อผิดพลาดระหว่างประมวลผล กรุณาลองใหม่อีกครั้งหรือรีเฟรชหน้าเว็บ") from e
