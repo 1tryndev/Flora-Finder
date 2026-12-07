@@ -80,6 +80,7 @@ def get_recommendations(user_preferences):
     - If unlimited_budget is True, do not apply a budget limit. But if it is False, consider the budget range when making recommendations.
     - If the user selects "ดอกไม้ชนิดเดียว", recommend a single flower type. If the user selects "ช่อดอกไม้หลายชนิด", recommend a flower bouquet combining multiple flower types. But if the user selects "ไม่จำกัด", you can recommend either a single flower type or a bouquet.
     - Provide realistic price ranges for the flowers in Thai Baht (THB) based on the current market in Thailand.
+    - Respond primarily in Thai only. Use English only for relevant terms or English translations. Never include any other language under any circumstances.
     """
 
     print("กำลังส่ง Prompt ไปยัง Gemini...")
